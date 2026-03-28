@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Swadisht Indian Restaurant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+
+    /* Background Image */
+    background: 
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+        url("https://images.unsplash.com/photo-1604908176997-4315b0b45f1b");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* NAVBAR FIX */
+.navbar {
+    background: rgba(0,0,0,0.9);
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.navbar ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: gold;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: gold;
+    font-size: 50px;
+    margin: 30px 0;
+    animation: glow 2s infinite alternate;
+}
+
+/* About Section */
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* Image */
+.about img {
+    width: 350px;
+    border-radius: 15px;
+    margin: 20px;
+    transition: 0.4s;
+    box-shadow: 0 0 15px rgba(255,215,0,0.4);
+}
+
+.about img:hover {
+    transform: scale(1.05);
+}
+
+/* Text Box */
+.about-text {
+    max-width: 500px;
+    margin: 20px;
+    animation: fadeUp 1.5s ease;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+}
+
+.about-text h2 {
+    color: gold;
+}
+
+.about-text p {
+    line-height: 1.8;
+}
+
+/* Points */
+.points {
+    margin-top: 15px;
+}
+
+.points li {
+    margin: 8px 0;
+    transition: 0.3s;
+}
+
+.points li:hover {
+    color: gold;
+    transform: translateX(8px);
+}
+
+/* Chef Section */
+.chefs {
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.chefs h2 {
+    color: gold;
+}
+
+.chef-box {
+    display: inline-block;
+    margin: 20px;
+    text-align: center;
+}
+
+.chef-box img {
+    width: 200px;
+    border-radius: 50%;
+    transition: 0.4s;
+    border: 3px solid gold;
+}
+
+.chef-box img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px gold;
+}
+
+.chef-box h3 {
+    margin-top: 10px;
+    color: gold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+    color: #ccc;
+}
+
+/* Animations */
+@keyframes glow {
+    from { text-shadow: 0 0 10px gold; }
+    to { text-shadow: 0 0 40px gold; }
+}
+
+@keyframes fadeUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="Reservation.html">Reservation</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<h1>About Us 🍴</h1>
+
+<!-- About Section -->
+<div class="about">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.xq11_LCXTFjwQcL3ztOjQgHaEK?w=2800&h=1575&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+    <div class="about-text">
+        <h2>Welcome to Foodies Restaurant 🇮🇳</h2>
+        
+        <p>
+            At Foodies Restaurant, we celebrate the true essence of Indian cuisine. 
+            Our dishes are inspired by traditional recipes passed down through generations.
+        </p>
+
+        <p>
+            From spicy North Indian curries to flavorful South Indian delicacies, 
+            every dish is prepared with love and authenticity.
+        </p>
+
+        <p>
+            Our goal is simple — to serve happiness on every plate.
+        </p>
+
+        <ul class="points">
+            <li>🍛 Authentic Indian Cuisine</li>
+            <li>🌿 Fresh Ingredients</li>
+            <li>👨‍🍳 Expert Chefs</li>
+            <li>🏠 Family-Friendly Ambience</li>
+            <li>🎶 Peaceful Dining</li>
+            <li>🚚 Fast Service</li>
+            <li>💯 Quality Food</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Chef Section -->
+<div class="chefs">
+    <h2>Our Special Chefs 👨‍🍳</h2>
+
+    <div class="chef-box">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg">
+        <h3>Chef Raj</h3>
+        <p>North Indian Expert</p>
+    </div>
+
+    <div class="chef-box">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg">
+        <h3>Chef Anjali</h3>
+        <p>South Indian Specialist</p>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Swadisht Indian Restaurant | Taste of India 🇮🇳</p>
+</footer>
+
+</body>
+</html>
